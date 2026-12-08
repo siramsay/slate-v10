@@ -1,5 +1,5 @@
 /* Check Spacing */
-.view-content {
+.views-element-container .three-col .view-content {
   display: grid;
   gap: 3rem;
 
