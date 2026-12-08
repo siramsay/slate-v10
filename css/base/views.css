@@ -1,9 +1,23 @@
 /* Check Spacing */
-.view-content {
+.views-element-container .three-col .view-content {
   display: grid;
   gap: 3rem;
 
+  max-width: 1200px;
+  /*grid-auto-flow: column;*/
+  grid-template-columns: repeat(3, 1fr);/*repeat(auto-fit, minmax(250px, 1fr));*/
+
+  & .views-row {
+    display: grid;
+    gap: 1rem;
+  }
+
   & .views-row > article {
     padding-block-end: 3rem;
+    width: 100%;
+  }
+
+  & .views-row img {
+    width: 100%;
   }
 }

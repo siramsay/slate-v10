@@ -159,3 +159,17 @@ table caption {
 .c3-legend-item.legend-item-off {
   opacity: 0.4 !important;
 }
+
+.view-content:has(.charts-figure) {
+  background: #f6f7f7;
+  border-radius: 10px;
+  padding: 20px 20px 20px 0;
+
+  .chart > svg {
+    width: 100%!important;
+  }
+}
+
+.view-content:has(.charts-figure) {}
+
+
