@@ -1,3 +1,16 @@
+:root {
+  /* Header height set because it is fixed and need to
+  * adjust login and logout top margins.
+  */
+  --header-height: 11em;
+
+  /* Used for absolute positioning width
+   * of the navigation menu.
+   */
+  --navigtaion-expanded: 265px;
+  --navigtaion-collapsed: 73px;
+}
+
 *,
 *:before,
 *:after {
@@ -41,6 +54,13 @@ h5 {
   margin: 0 auto 30px;
   padding-right: 15px;
   padding-left: 15px;
+
+  /* Logged in to account for new admin theme */
+  padding-top: 80px;
+
+  > .region-highlighted {
+    padding-block-start: 140px;
+  }
 }
 
 /* blockquote

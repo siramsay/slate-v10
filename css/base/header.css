@@ -19,3 +19,188 @@
   }
 }
 
+
+/* NS Specific Header Nav - copied from Rin */
+.user-logged-in header[role="banner"] {
+  /*padding-top: 80px;*/
+  height: calc(4em + 60px);
+}
+
+header[role="banner"] {
+  display: flex;
+  flex-wrap: wrap;
+  /* font-size: 2em; */
+  /* Below was taken from style css */
+  /* height: var(--header-height); */
+  /* color: white; */
+  z-index: 201;
+  position: fixed;
+  width: 100%;
+  /* Rin */
+  padding-top: 30px;
+  height: calc(4em + 40px);
+  font-size: 1em;
+
+
+  background: cornflowerblue;
+
+  /* top: 20px; */
+
+  /* Vertical Rhythm */
+  margin-block-start: 0;
+  *,
+  * *,
+  > * + * {
+    margin-block-start: 0!important;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+
+  html[data-admin-toolbar="collapsed"] .user-logged-in header {
+    width: calc(100% - var(--navigtaion-collapsed));
+  }
+
+  html[data-admin-toolbar="expanded"] .user-logged-in header {
+    width: calc(100% - var(--navigtaion-expanded));
+  }
+}
+
+header .nav-wrapper {
+  width: calc(100% - 40px);
+  max-width: 1318px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+
+  border-radius: 3px;
+  border: solid 1px var(--card);
+  /* background-color: rgba(244, 244, 234, 0.95); */
+  background-color: var(--mid-cream-f4f4ea95);
+  /*backdrop-filter: opacity(20%);*/
+  height: 64px;
+}
+
+@media only screen and (min-width: 768px) {
+  header .nav-wrapper {
+    width: calc(100% - 80px);
+    padding: 0 6rem 0 2rem;
+  }
+}
+
+header nav,
+header .branding {
+  margin: auto 0;
+}
+
+header .branding {
+  display: block;
+  font-size: 1.25rem;
+}
+
+.site-logo {
+  img {
+    max-width: 80px;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  header .branding {
+    font-size: 1.5rem;
+  }
+}
+
+header .branding ul {
+  margin: 0 0 0 0; /*TODO: Top needs to be set at 0 */
+  list-style: none;
+  padding: 0;
+}
+
+header .branding ul li {
+  padding-top: 0.2em; /* added to even up core menu.css*/
+}
+
+header a {
+  text-decoration-line: none;
+  color: var(--brand-purple);
+}
+
+header a:hover {
+  text-decoration: underline;
+  color: var(--brand-purple);
+  cursor: pointer;
+  border-bottom: none;
+}
+
+header .branding a:hover {
+  text-decoration: none;
+}
+
+
+/* TODO: move this to a new file */
+header nav {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+header nav ul {
+  margin: 0;
+  display: flex;
+  list-style: none;
+}
+
+header nav ul.menu {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media only screen and (min-width: 567px) {
+  header nav ul.menu {
+    gap: 4rem;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+
+  header nav,
+  header .branding {
+    padding: 0;
+  }
+
+  header nav ul.menu {
+    gap: 8rem;
+  }
+}
+
+@media only screen and (min-width: 800px) {
+
+  header .branding ul {
+    margin: 0 2em 0 0;
+    list-style: none;
+  }
+
+  header nav ul li.menu-item { /* .menu-item is drupal menu.css */
+    /*  margin-right: 2.5em remove so 2em is keep maybe nice to fix this later based on number of icon in the menu and width of desktop */
+  }
+}
+
+header nav ul li a {
+  padding: 0;
+}
+header nav ul li a span {
+  font-size: .35em;
+  display: block;
+  position: relative;
+  top: -1em;
+}
+
+
+header li {
+  position: relative;
+}
+
+
+
