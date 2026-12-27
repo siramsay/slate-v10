@@ -1,0 +1,24 @@
+/*layout-container*/
+
+.layout-container {
+  /*display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;*/
+  overflow: visible;
+  max-width: 1200px;
+  /* -webkit-flex-wrap: wrap;
+   -ms-flex-wrap: wrap;
+   flex-wrap: wrap;*/
+  position: relative;
+  margin: 0 auto 30px;
+  padding-right: 15px;
+  padding-left: 15px;
+
+  /* Logged in to account for new admin theme */
+  padding-top: 80px;
+
+  > .region-highlighted {
+    padding-block-start: 140px;
+  }
+}
