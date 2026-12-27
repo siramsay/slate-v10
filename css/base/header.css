@@ -57,12 +57,17 @@ header[role="banner"] {
 
 @media only screen and (min-width: 1024px) {
 
+
+  html[data-admin-toolbar="collapsed"] .user-logged-in .dialog-off-canvas-main-canvas {
+    margin-inline-start: var(--navigtaion-collapsed)!important;
+  }
+
   html[data-admin-toolbar="collapsed"] .user-logged-in header {
-    width: calc(100% - var(--navigtaion-collapsed));
+    width: calc(100% - var(--navigtaion-collapsed) - 30px);
   }
 
   html[data-admin-toolbar="expanded"] .user-logged-in header {
-    width: calc(100% - var(--navigtaion-expanded));
+    width: calc(100% - var(--navigtaion-expanded) - 30px);
   }
 }
 
