@@ -1,24 +1,44 @@
 /*layout-container*/
+.user-logged-in {
+  padding-top: 80px;
+}
 
 .layout-container {
-  /*display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex;*/
   overflow: visible;
-  max-width: 1200px;
-  /* -webkit-flex-wrap: wrap;
-   -ms-flex-wrap: wrap;
-   flex-wrap: wrap;*/
   position: relative;
+  width: 100%;
   margin: 0 auto 30px;
-  padding-right: 15px;
-  padding-left: 15px;
 
-  /* Logged in to account for new admin theme */
-  padding-top: 80px;
-
-  > .region-highlighted {
+  > .region-highlighted:has([data-drupal-messages]) {
     padding-block-start: 140px;
   }
+
+  .region-breadcrumb:has(#block-slate-breadcrumbs) {
+    #block-slate-breadcrumbs {
+      padding-top: 140px;
+      max-width: 1632px;
+      margin: 0 auto;
+    }
+  }
+
+
+
+  .region-content > :where(#block-slate-page-title,
+                           #block-slate-content,
+                           #block-slate-ecmwfweatherforecast
+                           ) {
+    max-width: 1632px;
+    margin: 0 auto;
+  }
+
+  #block-slate-simplesnowforecast {
+    padding-top: 140px;
+    background: #f6f7f7;
+
+    > * {
+    max-width: 1632px;
+    margin: 0 auto;
+    }
+  }
+
 }
