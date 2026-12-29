@@ -1,6 +1,11 @@
 /*layout-container*/
 .user-logged-in {
-  padding-top: 80px;
+  /* padding-top: 80px; */
+
+  .top-bar {
+    min-height: 68px;
+    block-size: 66px;
+  }
 }
 
 .layout-container {
@@ -15,13 +20,11 @@
 
   .region-breadcrumb:has(#block-slate-breadcrumbs) {
     #block-slate-breadcrumbs {
-      padding-top: 140px;
+      padding-top: 220px;
       max-width: 1632px;
       margin: 0 auto;
     }
   }
-
-
 
   .region-content > :where(#block-slate-page-title,
                            #block-slate-content,
@@ -32,7 +35,7 @@
   }
 
   #block-slate-simplesnowforecast {
-    padding-top: 140px;
+    padding-top: 220px;
     background: #f6f7f7;
 
     > * {

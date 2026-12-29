@@ -4,9 +4,11 @@
     margin: 0;
   }
 }
+
 #block-slate-search-form-wide {
   display: none;
 }
+
 @media screen and (min-width: 768px) {
   #block-slate-search-form-narrow {
     display: none;
@@ -22,17 +24,13 @@
 
 /* NS Specific Header Nav - copied from Rin */
 .user-logged-in header[role="banner"] {
-  /*padding-top: 80px;*/
+  padding-top: 80px;
   height: calc(4em + 60px);
 }
 
 header[role="banner"] {
   display: flex;
   flex-wrap: wrap;
-  /* font-size: 2em; */
-  /* Below was taken from style css */
-  /* height: var(--header-height); */
-  /* color: white; */
   z-index: 201;
   width: 100%;
   /* Rin */
@@ -67,7 +65,7 @@ header[role="banner"] {
 }
 
 header .nav-wrapper {
-  /* width: calc(100% - 40px); */
+  width: 100%;
   max-width: 1632px;
   margin: 0 auto;
   padding: 0 2rem;
@@ -81,12 +79,6 @@ header .nav-wrapper {
   /*backdrop-filter: opacity(20%);*/
   height: 64px;
 }
-
-
-  header .nav-wrapper {
-    width: 100%;
-    padding: 0 2rem;
-  }
 
 @media only screen and (min-width: 1024px) {
 
