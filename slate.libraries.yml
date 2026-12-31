@@ -2,6 +2,8 @@ base:
   version: VERSION
   css:
     base:
+      css/base/layout_container.css:
+        weight: 0
       css/base/comments.css:
         weight: 0
       css/base/details.css:

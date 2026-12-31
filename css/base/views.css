@@ -1,11 +1,18 @@
 /* Check Spacing */
 .views-element-container .three-col .view-content {
-  display: grid;
-  gap: 3rem;
 
-  max-width: 1200px;
-  /*grid-auto-flow: column;*/
-  grid-template-columns: repeat(3, 1fr);/*repeat(auto-fit, minmax(250px, 1fr));*/
+  display: grid;
+  max-width: 1632px;
+
+  @media screen and (min-width: 992px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  @media screen and (min-width: 1440px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
 
   & .views-row {
     display: grid;

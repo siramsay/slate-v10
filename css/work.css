@@ -1,3 +1,16 @@
+:root {
+  /* Header height set because it is fixed and need to
+  * adjust login and logout top margins.
+  */
+  --header-height: 11em;
+
+  /* Used for absolute positioning width
+   * of the navigation menu.
+   */
+  --navigtaion-expanded: 265px;
+  --navigtaion-collapsed: 73px;
+}
+
 *,
 *:before,
 *:after {
@@ -25,22 +38,9 @@ h5 {
   cursor: default;
 }
 
-/*layout-container*/
-
-.layout-container {
-  /*display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex;*/
-  overflow: visible;
-  max-width: 1200px;
- /* -webkit-flex-wrap: wrap;
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;*/
-  position: relative;
-  margin: 0 auto 30px;
-  padding-right: 15px;
-  padding-left: 15px;
+img {
+  width: 100%;
+  height: auto;
 }
 
 /* blockquote

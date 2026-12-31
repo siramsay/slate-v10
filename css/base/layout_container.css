@@ -1,0 +1,47 @@
+/*layout-container*/
+.user-logged-in {
+  /* padding-top: 80px; */
+
+  .top-bar {
+    min-height: 68px;
+    block-size: 66px;
+  }
+}
+
+.layout-container {
+  overflow: visible;
+  position: relative;
+  width: 100%;
+  margin: 0 auto 30px;
+
+  > .region-highlighted:has([data-drupal-messages]) {
+    padding-block-start: 140px;
+  }
+
+  .region-breadcrumb:has(#block-slate-breadcrumbs) {
+    #block-slate-breadcrumbs {
+      padding-top: 220px;
+      max-width: 1632px;
+      margin: 0 auto;
+    }
+  }
+
+  .region-content > :where(#block-slate-page-title,
+                           #block-slate-content,
+                           #block-slate-ecmwfweatherforecast
+                           ) {
+    max-width: 1632px;
+    margin: 0 auto;
+  }
+
+  #block-slate-simplesnowforecast {
+    padding-top: 220px;
+    background: #f6f7f7;
+
+    > * {
+    max-width: 1632px;
+    margin: 0 auto;
+    }
+  }
+
+}
